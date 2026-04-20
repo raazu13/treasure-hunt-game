@@ -43,6 +43,8 @@ A Java Swing based Treasure Hunt simulation where three hunters compete to maxim
 
 ### Main GUI
 <img width="2008" height="1442" alt="Gui" src="https://github.com/user-attachments/assets/7a615c78-d2ea-4a0c-8b1b-bc54e39af241" />
+<img width="1172" height="1324" alt="graph2" src="https://github.com/user-attachments/assets/04b6ece9-07a9-4f8b-b6ce-938c1bddbbd0" />
+
 
 
 ### Simulation Result
