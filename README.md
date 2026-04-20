@@ -73,16 +73,12 @@ Each hunter is randomly assigned a destination and must travel through the short
 ```java
 TreasureHuntGUI.java
 
----
-Future Improvements
-Better UI design
-Save / Load graph
-Animations
-More treasure locations
-Statistics dashboard
+ ## Future Improvements & Author
 
----
----
-Author
-Raju Kushwaha
----
+- Better UI design
+- Save / Load graph
+- Animations
+- More treasure locations
+- Statistics dashboard
+
+**Author:** Raju Kushwaha
